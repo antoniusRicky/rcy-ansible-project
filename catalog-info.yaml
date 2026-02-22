@@ -1,0 +1,15 @@
+---
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: ansible_rcy.rcy
+  tags:
+    - ansible
+    - playbook
+  annotations:
+    backstage.io/techdocs-ref: dir:.
+    github.com/project-slug: antoniusRicky/rcy-ansible-project
+spec:
+  type: playbook-project
+  lifecycle: production
+  owner: antoniusRicky
